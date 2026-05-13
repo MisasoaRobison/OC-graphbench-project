@@ -1,33 +1,86 @@
 === FunSearch evolution start ===
-benchmark=benchmark/benchmark.csv  iterations=5  sub_size=4  budget=2.0s/conj  islands=2  prefer_llm=False
-Sub-benchmark: 4 conjectures, IDs=[1708, 7711, 4668, 2041]
-  seed #0: fitness=400.74  refuted=4/4  time=0.6s  |terms|=1
-  seed #1: fitness=400.75  refuted=4/4  time=0.5s  |terms|=5
-  seed #2: fitness=400.76  refuted=4/4  time=0.4s  |terms|=6
-  seed #3: fitness=400.77  refuted=4/4  time=0.3s  |terms|=6
-  seed #4: fitness=400.75  refuted=4/4  time=0.5s  |terms|=4
+benchmark=benchmark/benchmark.csv  iterations=40  sub_size=10  budget=3.0s/conj  islands=4  prefer_llm=False
+Sub-benchmark: 10 conjectures, IDs=[4247, 2117, 6574, 4712, 1587, 7811, 4668, 3157, 6179, 5421]
+  seed #0: fitness=1002.68  refuted=10/10  time=3.2s  |terms|=1
+  seed #1: fitness=799.22  refuted=8/10  time=7.8s  |terms|=5
+  seed #2: fitness=902.52  refuted=9/10  time=4.8s  |terms|=6
+  seed #3: fitness=901.76  refuted=9/10  time=7.4s  |terms|=6
+  seed #4: fitness=902.33  refuted=9/10  time=6.7s  |terms|=4
 
 --- Evolution loop ---
-[1/5] island=0 [KEPT] fitness=400.76  refuted=4/4  time=0.4s  |terms|=7
-[2/5] island=0 [KEPT] fitness=400.76  refuted=4/4  time=0.4s  |terms|=6
-[3/5] island=1 [ACCEPTED] fitness=400.77  refuted=4/4  time=0.3s  |terms|=6
+[1/40] island=2 [KEPT] fitness=902.52  refuted=9/10  time=4.8s  |terms|=5
+[2/40] island=0 [rejected] fitness=902.23  refuted=9/10  time=7.7s  |terms|=4
+[3/40] island=3 [KEPT] fitness=901.69  refuted=9/10  time=8.1s  |terms|=5
+[4/40] island=1 [KEPT] fitness=798.63  refuted=8/10  time=8.7s  |terms|=4
+[5/40] island=0 [rejected] fitness=799.17  refuted=8/10  time=8.3s  |terms|=2
+[6/40] island=0 [rejected] fitness=901.71  refuted=9/10  time=7.9s  |terms|=6
+[7/40] island=0 [rejected] fitness=799.11  refuted=8/10  time=8.9s  |terms|=2
+[8/40] island=3 [KEPT] fitness=901.69  refuted=9/10  time=8.1s  |terms|=6
+[9/40] island=1 [KEPT] fitness=798.58  refuted=8/10  time=9.2s  |terms|=5
+[10/40] island=3 [KEPT] fitness=901.13  refuted=9/10  time=8.7s  |terms|=6
   -> migration: worst island re-seeded with best program
-  island 0: best fitness=400.770 refuted=4 time=0.3s |terms|=6
-  island 1: best fitness=400.770 refuted=4 time=0.3s |terms|=6
-[4/5] island=0 [KEPT] fitness=400.75  refuted=4/4  time=0.5s  |terms|=6
-[5/5] island=1 [KEPT] fitness=400.76  refuted=4/4  time=0.4s  |terms|=6
+  island 0: best fitness=1002.684 refuted=10 time=3.2s |terms|=1
+  island 1: best fitness=1002.684 refuted=10 time=3.2s |terms|=1
+  island 2: best fitness=902.522 refuted=9 time=4.8s |terms|=6
+  island 3: best fitness=901.764 refuted=9 time=7.4s |terms|=6
+[11] island=0 (duplicate, skipped)
+[12/40] island=3 [ACCEPTED] fitness=901.98  refuted=9/10  time=5.2s  |terms|=4
+[13/40] island=3 [ACCEPTED] fitness=902.50  refuted=9/10  time=5.0s  |terms|=6
+[14/40] island=2 [ACCEPTED] fitness=1002.71  refuted=10/10  time=2.9s  |terms|=5
+[15/40] island=1 [ACCEPTED] fitness=1002.70  refuted=10/10  time=3.0s  |terms|=2
+[16] island=3 (duplicate, skipped)
+[17/40] island=3 [KEPT] fitness=901.84  refuted=9/10  time=6.6s  |terms|=6
+[18/40] island=0 [rejected] fitness=798.46  refuted=8/10  time=10.4s  |terms|=2
+[19/40] island=0 [rejected] fitness=902.27  refuted=9/10  time=7.3s  |terms|=1
+[20/40] island=2 [rejected] fitness=902.22  refuted=9/10  time=7.8s  |terms|=4
+  -> migration: worst island re-seeded with best program
+  island 0: best fitness=1002.684 refuted=10 time=3.2s |terms|=1
+  island 1: best fitness=1002.697 refuted=10 time=3.0s |terms|=2
+  island 2: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
+  island 3: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
+[21/40] island=1 [rejected] fitness=902.19  refuted=9/10  time=8.1s  |terms|=1
+[22/40] island=2 [rejected] fitness=901.65  refuted=9/10  time=8.5s  |terms|=6
+[23] island=0 (duplicate, skipped)
+[24/40] island=3 [rejected] fitness=902.28  refuted=9/10  time=7.2s  |terms|=5
+[25/40] island=2 [rejected] fitness=801.43  refuted=8/10  time=8.6s  |terms|=6
+[26] island=3 (duplicate, skipped)
+[27] island=0 (duplicate, skipped)
+[28/40] island=1 [rejected] fitness=902.31  refuted=9/10  time=6.9s  |terms|=2
+[29/40] island=0 [rejected] fitness=902.20  refuted=9/10  time=8.0s  |terms|=4
+[30/40] island=3 [rejected] fitness=901.53  refuted=9/10  time=9.7s  |terms|=5
+  -> migration: worst island re-seeded with best program
+  island 0: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
+  island 1: best fitness=1002.697 refuted=10 time=3.0s |terms|=2
+  island 2: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
+  island 3: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
+[31] island=2 (duplicate, skipped)
+[32/40] island=3 [rejected] fitness=901.75  refuted=9/10  time=7.5s  |terms|=6
+[33/40] island=1 [rejected] fitness=902.14  refuted=9/10  time=8.6s  |terms|=2
+[34/40] island=2 [rejected] fitness=902.19  refuted=9/10  time=8.1s  |terms|=5
+[35/40] island=2 [rejected] fitness=902.08  refuted=9/10  time=9.2s  |terms|=5
+[36/40] island=1 [rejected] fitness=902.17  refuted=9/10  time=8.3s  |terms|=1
+[37/40] island=3 [rejected] fitness=801.39  refuted=8/10  time=8.6s  |terms|=5
+[38/40] island=0 [rejected] fitness=902.26  refuted=9/10  time=7.4s  |terms|=4
+[39/40] island=0 [rejected] fitness=901.13  refuted=9/10  time=8.7s  |terms|=6
+[40/40] island=3 [rejected] fitness=801.82  refuted=8/10  time=9.3s  |terms|=5
+  -> migration: worst island re-seeded with best program
+  island 0: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
+  island 1: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
+  island 2: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
+  island 3: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
 
-=== Evolution done in 4.3s ===
-  island 0: best fitness=400.770 refuted=4 time=0.3s |terms|=6
-  island 1: best fitness=400.770 refuted=4 time=0.3s |terms|=6
+=== Evolution done in 291.6s ===
+  island 0: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
+  island 1: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
+  island 2: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
+  island 3: best fitness=1002.707 refuted=10 time=2.9s |terms|=5
 
-Best program: fitness=400.77  refuted=4/4  time=0.3s
+Best program: fitness=1002.71  refuted=10/10  time=2.9s
 Terms:
-  - 0.0100 * size_penalty
-  + 0.0200 * n
-  + 0.0500 * Delta
-  + 0.1000 * leaves
-  + 0.3000 * xy_gap
-  + 1.0000 * violation
+  - 0.5000 * isolated_penalty
+  + 0.0010 * n
+  + 0.0500 * leaves
+  + 0.1542 * violation
+  + 1.0000 * density_balance
 
 Wrote evolved score to results/evolved_score.py

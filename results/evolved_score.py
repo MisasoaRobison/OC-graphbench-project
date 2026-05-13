@@ -50,10 +50,9 @@ def heuristic_score(G, invariants, conjecture):
     size_penalty = -float(n)
 
     return (
-        - 0.0100 * size_penalty
-        + 0.0200 * n
-        + 0.0500 * Delta
-        + 0.1000 * leaves
-        + 0.3000 * xy_gap
-        + 1.0000 * violation
+        - 0.5000 * isolated_penalty
+        + 0.0010 * n
+        + 0.0500 * leaves
+        + 0.1542 * violation
+        + 1.0000 * density_balance
     )
